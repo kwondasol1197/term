@@ -1,0 +1,30 @@
+# Query: localhost
+
+11 results - 8 files
+
+index.js:
+  26:     origin: 'http://192.0.0.2:5175', // 프론트엔드 주소 정확히 지정
+  48:     console.log(`Example app listening at http://localhost:${port}`);
+
+blog-frontend/src/api/posts.js:
+  3: const API_URL = 'http://192.0.0.2:8000/';
+
+blog-frontend/src/pages/AdminOrders.tsx:
+  17:     axios.get('http://192.0.0.2:8000/orders').then(res => setOrders(res.data));
+  25:       await axios.patch(`http://192.0.0.2:8000/decision/${id}`, {status, comment });
+
+blog-frontend/src/pages/CreateOrder.tsx:
+  21:       await axios.post('http://192.0.0.2:8000/orders', { title, description, items });
+
+blog-frontend/src/pages/login.jsx:
+  3:   const res = await axios.post('http://192.0.0.2:8000/auth/login', { email, password });
+
+blog-frontend/src/pages/OrderList.tsx:
+  40:         const res = await axios.get('http://192.0.0.2:8000/orders');
+
+blog-frontend/src/services/auth.js:
+   4:     baseURL: 'http://192.0.0.2:8000',
+  30:     const res = await api.get('http://192.0.0.2:8000/auth/me',{
+
+blog-frontend/src/utils/axiosInstance.ts:
+  4:   baseURL: 'http://192.0.0.2:8000', // API 주소
